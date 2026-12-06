@@ -1,6 +1,6 @@
 {
   "sentiment": {
-    "score_7d": -0.020918795838952065,
+    "score_7d": -0.0209188312292099,
     "headline_count_7d": 4,
     "model": "finbert",
     "coverage": "partial"
